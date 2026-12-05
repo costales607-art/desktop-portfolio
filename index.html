@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jake B. Dasmariñas | CRM Automation & Systems Specialist</title>
-  <meta name="description" content="I build the GoHighLevel, ClickUp and Apps Script systems that replace manual handoffs, so teams can run without chasing tasks.">
+  <meta name="description" content="GoHighLevel automation for agencies and service businesses. I replace manual follow-up, order entry and reporting with workflows that run on their own.">
   <meta property="og:title" content="Jake B. Dasmariñas | CRM Automation & Systems Specialist">
   <meta property="og:description" content="Systems that run themselves: GoHighLevel, ClickUp, Google Apps Script and Slack automation.">
   <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}document.documentElement.classList.add('js');</script>
@@ -83,6 +83,12 @@
     .link { color:var(--muted); font-weight:500; text-decoration:underline; text-underline-offset:4px; align-self:center; }
     .link:hover { color:var(--text); }
     .small { margin-top:18px; }
+    .hero-me { display:none; align-items:center; justify-content:center; gap:12px; margin-bottom:26px; }
+    .hero-me img { width:56px; height:56px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); }
+    .hero .stats { grid-template-columns:repeat(3,1fr); gap:10px; max-width:780px; margin:46px auto 0; text-align:left; }
+    .hero .stat { padding:16px 16px; border-radius:14px; }
+    .hero .stat b { font-size:clamp(1.35rem,3.4vw,2.1rem); }
+    .hero .stat span { display:block; font-size:.82rem; line-height:1.35; margin-top:2px; }
     .scroll { position:absolute; bottom:26px; left:50%; width:26px; height:42px; border:2px solid var(--muted); border-radius:14px; transform:translateX(-50%); opacity:.6; }
     .scroll::after { content:''; position:absolute; top:7px; left:50%; width:4px; height:8px; margin-left:-2px; border-radius:3px; background:var(--muted); animation:wheel 1.6s infinite; }
     @keyframes wheel { 0%{opacity:1;transform:translateY(0)} 100%{opacity:0;transform:translateY(14px)} }
@@ -192,6 +198,7 @@
       .svcs { grid-template-columns:1fr; }
       .about { grid-template-columns:1fr; } .about .pic { max-width:260px; }
       section { padding:80px 0; } .arrow { display:none; }
+      .hero-me { display:flex; } .scroll { display:none; } .hero .wrap { padding-top:40px; }
     }
     @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto} *,*::before,*::after { animation:none!important; transition:none!important; } .line>span,.fade,.js .rv { opacity:1!important; transform:none!important; } }
   </style>
@@ -222,7 +229,6 @@
         <a class="item" href="#work"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2"/></svg>Work<em>8</em></a>
         <a class="item" href="#services"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>Services</a>
         <a class="item" href="#about"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>About</a>
-        <a class="item" href="#faq"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 0c0 1.5-2.5 2-2.5 3.5M12 17h.01"/></svg>FAQ</a>
         <div class="mono menu-h">General</div>
         <a class="item" href="#contact"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Contact</a>
         <a class="item" href="Jake_Dasmarinas_Resume.pdf" download><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>Resume</a>
@@ -240,31 +246,27 @@
     <div class="hero">
       <canvas id="fx" aria-hidden="true"></canvas>
       <div class="wrap">
+        <div class="hero-me fade"><img src="profile.jpg" alt="Jake B. Dasmariñas"><span class="status"><i></i>Taking on GHL projects</span></div>
         <h2 class="big">
           <span class="line thin"><span>Systems that</span></span>
           <span class="line bold"><span>run themselves.</span></span>
         </h2>
-        <div class="type fade">GoHighLevel · ClickUp · Apps Script · Slack</div>
-        <p class="lead fade">I'm a CRM automation and systems specialist. I build the systems that replace manual handoffs, so teams can spend their time on work only people can do.</p>
+        <div class="type fade">GoHighLevel · ClickUp · Apps Script · Slack · Claude</div>
+        <p class="lead fade">I'm Jake, a GoHighLevel automation specialist for agencies and service businesses. I replace manual follow-up, order entry and reporting with workflows that run on their own, so your team can focus on work only people can do.</p>
         <div class="cta fade d2">
-          <a class="btn" href="mailto:costales607@gmail.com?subject=Let%27s%20talk">Email me</a>
+          <a class="btn" href="mailto:costales607@gmail.com?subject=15-min%20call&body=Hi%20Jake%2C%0D%0A%0D%0AI%27d%20like%20a%20quick%2015-minute%20call.%0D%0A%0D%0ATools%20we%20use%3A%0D%0AWhere%20work%20gets%20stuck%3A%0D%0AGood%20times%20(with%20timezone)%3A">Book a 15-min call</a>
           <a class="btn ghost" href="#work">See the work →</a>
         </div>
         <p class="fade d2 small"><a class="link" href="Jake_Dasmarinas_Resume.pdf" download>or download my resume</a></p>
+        <div class="stats fade d2">
+          <div class="stat"><b>60+</b><span>Slack channels routed by webhook</span></div>
+          <div class="stat"><b>15 min</b><span>from order receipt to CRM contact</span></div>
+          <div class="stat"><b>90+ → 25</b><span>messy CSV columns cut to CRM-ready fields</span></div>
+        </div>
       </div>
       <div class="scroll" aria-hidden="true"></div>
     </div>
 
-
-    <section>
-      <div class="wrap">
-        <div class="stats">
-          <div class="stat rv"><b>60+</b><span>Slack channels routed by webhook</span></div>
-          <div class="stat rv"><b>15 min</b><span>from order receipt to CRM contact</span></div>
-          <div class="stat rv"><b>90+ → 25</b><span>messy CSV columns cut to CRM-ready fields</span></div>
-        </div>
-      </div>
-    </section>
 
     <section>
       <div class="wrap">
@@ -285,9 +287,8 @@
       <div class="wrap">
         <span class="mono rv">Selected work</span>
         <h2 class="t rv"><span class="thin">Builds you can</span><br><span class="bold">open right now.</span></h2>
-        <p class="sub rv">Three core builds first. Click any card to see the problem, what I built and the result.</p>
+        <p class="sub rv">Click any build to see the problem, what I built and the result.</p>
         <div class="work" id="workGrid"></div>
-        <div class="morewrap" id="moreWrap"><button class="btn ghost" id="moreBtn" type="button">Show 5 more builds</button></div>
       </div>
     </section>
 
@@ -346,7 +347,6 @@
           <details open><summary>What do you actually build?</summary><p>CRM setup, A2P registration, multi-step workflow automation, GoHighLevel to ClickUp request and billing systems, webhook routing, Google Apps Script tools, data cleanup and migration, and spreadsheet reporting.</p></details>
           <details><summary>Can you work inside an existing GoHighLevel account?</summary><p>Yes. I configure, troubleshoot and improve live accounts: sub-account setup, smart lists, pipeline logic, integrations, and SMS deliverability problems such as opt-out and error-limit pauses.</p></details>
           <details><summary>Do you handle data migration and cleanup?</summary><p>Yes. I build cleaning and mapping routines for messy CSV exports so contacts import into the right CRM fields without manual stripping.</p></details>
-          <details><summary>How quickly do you learn a new platform?</summary><p>Fast, and I document what I build. In a few months I became independent on GoHighLevel, including A2P registration and a ClickUp-connected billing system.</p></details>
         </div>
       </div>
     </section>
@@ -355,10 +355,10 @@
       <div class="wrap">
         <span class="mono rv">Contact</span>
         <h2 class="t rv"><span class="thin">Tell me where</span><br><span class="bold">work gets stuck.</span></h2>
-        <p class="s rv">If your team is losing time to manual follow-up, copy-paste reporting or messy handoffs, send me the details and I'll reply with a plan.</p>
-        <p class="s rv" style="margin-top:-12px"><strong>In your first message, tell me:</strong> the tools you use, where work gets stuck, and how often it happens.</p>
+        <p class="s rv">If your team is losing time to manual follow-up, copy-paste reporting or messy handoffs, book a quick call and I'll reply with a plan.</p>
+        <p class="s rv" style="margin-top:-12px">Helpful to mention, but optional: the tools you use, where work gets stuck, and how often.</p>
         <div class="cta rv">
-          <a class="btn" href="mailto:costales607@gmail.com?subject=Let%27s%20talk">Email me</a>
+          <a class="btn" href="mailto:costales607@gmail.com?subject=15-min%20call&body=Hi%20Jake%2C%0D%0A%0D%0AI%27d%20like%20a%20quick%2015-minute%20call.%0D%0A%0D%0ATools%20we%20use%3A%0D%0AWhere%20work%20gets%20stuck%3A%0D%0AGood%20times%20(with%20timezone)%3A">Book a 15-min call</a>
           <a class="link" href="Jake_Dasmarinas_Resume.pdf" download>or download my resume</a>
         </div>
         <span class="mail">costales607@gmail.com</span>
@@ -476,7 +476,7 @@
   const P = order.map(i => projects[i]), M = order.map(i => meta[i]);
   const grid = $('#workGrid'), dlg = $('#dlg');
   grid.innerHTML = P.map((x, i) => `
-    <button class="card rv${i > 2 ? ' extra' : ''}" data-i="${i}" aria-label="Open ${x.t}">
+    <button class="card rv" data-i="${i}" aria-label="Open ${x.t}">
       <div class="im"><img src="${x.img}" alt="${x.c}" loading="lazy"></div>
       <div class="tx"><span class="chip">${x.c}</span><h3>${M[i][0]}</h3><p class="ln">${M[i][1]}</p><span class="more">See details →</span></div>
     </button>`).join('');
@@ -489,10 +489,6 @@
       <p><b>Problem</b>${x.p}</p><p><b>What I built</b>${x.b}</p><p><b>Result</b>${x.r}</p>
       <div class="tags">${x.s.map(t => `<span>${t}</span>`).join('')}</div></div>`;
     dlg.showModal();
-  });
-  $('#moreBtn').addEventListener('click', () => {
-    grid.classList.add('all'); $('#moreWrap').hidden = true;
-    $$('#workGrid .extra').forEach(el => el.classList.add('in'));
   });
   dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('close')) dlg.close(); });
 
